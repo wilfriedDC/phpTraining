@@ -7,3 +7,4 @@ require_once "Models/Post.php";
 require_once "Models/Commentaire";
 require_once "Blog.php";
 
+$user1 
